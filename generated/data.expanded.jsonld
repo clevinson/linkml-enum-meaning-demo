@@ -1,0 +1,13 @@
+[
+  {
+    "@type": [
+      "https://example.org/demo/Product"
+    ],
+    "https://example.org/demo/availability": [
+      {
+        "@value": "in_stock"
+      }
+    ],
+    "@id": "https://example.org/demo/product1"
+  }
+]

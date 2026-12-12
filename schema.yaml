@@ -1,0 +1,25 @@
+id: https://example.org/demo
+name: demo
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ex: https://example.org/demo/
+  schema: http://schema.org/
+default_prefix: ex
+imports:
+  - linkml:types
+
+classes:
+  Product:
+    attributes:
+      id:
+        identifier: true
+      availability:
+        range: AvailabilityEnum
+
+enums:
+  AvailabilityEnum:
+    permissible_values:
+      in_stock:
+        meaning: schema:InStock
+      out_of_stock:
+        meaning: schema:OutOfStock
